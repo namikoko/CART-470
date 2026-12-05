@@ -5,6 +5,23 @@ We first tested with a breadboard, but the colour sensor we're using now connect
 That helped, because the enclosure is small and a breadboard wouldn't have fit. The final setup is just the Arduino and the colour sensor
 inside the printed case.
 
+The enclosure started as sketches with the measurements of each component. The first idea was a hollow rectangle with an opening on the side.
+Internal dimensions: 7.9 cm long, 6.5 cm wide, 2 cm high. External dimensions: 8.5 cm long, 7.1 cm wide, 2.3 cm high, with a 0.3 cm wall.
+![Enclosure sketch with dimensions](images/sketch-enclosure-dimensions.jpg)
+![Enclosure ideas and measurements](images/sketch-enclosure-ideas.jpg)
+![Top and side views of the lid](images/sketch-lid-views.jpg)
+![Sizes of the components](images/sketch-component-sizes.jpg)
+The sketches were modelled in Blender with two options, one with an opening covered by a transparent sheet and one with a slide-in lid.
+![Blender options 1 and 2](images/blender-options-1-2.jpg)
+Option 3 was made in Onshape with a rounded lid, which is more comfortable than holding a rectangle with sharp edges.
+![Onshape option 3](images/onshape-option-3.jpg)
+At the 3D printing lab, they advised adding edges on the lid like a grip, so it's easier to hold and doesn't slip.
+![Lid with grip edges](images/grip-lid-model-1.jpg)
+![Lid with grip edges, front view](images/grip-lid-model-2.jpg)
+This is the final design that was submitted to the lab. The estimated time to finish printing was Friday, at the latest Monday.
+![Final design for printing](images/final-print-design-1.jpg)
+![Final design for printing, side view](images/final-print-design-2.jpg)
+
 Testing colour detection
 
 On Monday, the team met at 4 pm outside the computation lab to put everything together and test it. there were two printed shapes:
@@ -17,6 +34,7 @@ Using a phone screen was useful because it gave us clean, consistent colours bef
 Ceramic surfaces are glossy and uneven, so they will probably be harder to read.
 Terence was working on getting the sensor to recognize a consistent pattern for each colour, videos were recorded  of the tests for documentation.
 Testing the colour sensor with the 3D-printed enclosure
+![Testing the colour sensor with the 3D-printed enclosure](images/testing-scanner-enclosure.jpg)
 Holding the scanner made me think about how the audience will interact with the final piece. 
 
 The shape matters: it needs to feel natural to hold, and it has to sit at the right distance from the bead for the sensor to read it accurately.

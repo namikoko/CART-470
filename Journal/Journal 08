@@ -6,17 +6,20 @@ Design prototype #1
 This design is an improved version of our initial model. It has a more rectangular shape with heavily rounded edges,
 combining elements of our original design with Nadia’s idea of referencing the look of wax cylinders. 
 Since this version is already thicker, we added a handle to make it easier to hold.
+![Design prototype 1](images/prototype-1.jpg)
 
 Design prototype #2
 This design directly imitates the appearance of the wax cylinder that inspired Nadia’s project. 
 Because the components need to fit inside, the casing has to be more elongated so it looks clean and intentional rather than bulky. 
 We also discussed colour. The casing could stay black, or we could print it in one of the tapestry’s colours 
 so it feels like part of the art piece instead of a separate tool.
+![Design prototype 2](images/prototype-2.jpg)
 
 Design prototype #3
 This design is also cylindrical, to replicate traditional wax cylinders.
 The base is flatter because Nadia mentioned she would prefer to hold the object by its sides rather than like a flashlight.
 To respect her original vision while accommodating this, we added a handle instead of adding grips to the sides.
+![Design prototype 3](images/prototype-3.jpg)
 
 The wax cylinder reference is meaningful for the project. Wax cylinders were one of the first ways people recorded and preserved voices, 
 which connects directly to our question of how ceramic can “remember” a voice. 
@@ -28,6 +31,9 @@ We got some beads from the studio to test with, and this changed our approach. T
 so the differences between them were too subtle for the sensor to tell apart reliably by colour.
 Instead, we’re now scanning for the lightness of each bead. The differences in brightness are easier to detect consistently,
 which should make the scanner more reliable.
+In the test, the beads are laid out on white paper, from the light peach and sage ones to the dark navy, plum and brown ones,
+and the sensor is wired to the Arduino so we can read each bead one by one.
+![Testing the sensor with the beads from the studio](images/beads-lightness-test.jpg)
 
 This also changes how the sound will work. The song will need to be cut into sections so each one can be matched to a different level of lightness.
 When the scanner reads a bead, it will play the section that corresponds to that bead’s lightness. 

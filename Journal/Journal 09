@@ -21,6 +21,11 @@ lightest version as the untouched original, so the remix never strays too far fr
 In the end, I cut the music in three different ways and shared them with the team on our Google Drive.
 The numbering follows the beads' lightness: the lightest colours start at 1, and the darker the colour, the bigger the number.
 I built the cuts around the structure of the song, so the sounds don't clash when someone scans from one bead to another.
+The song is about two and a half minutes long and plays almost without any breaks. The sound stops at around 7 kHz, which shows it's an older recording,
+so it's hard to separate the voice from the instruments and working with the whole song made more sense.
+![Waveform of the song](images/song-waveform.png)
+The team's Arduino code follows the same logic, the audio player reads the files from the SD card as 001.mp3, 002.mp3 and so on,
+track 1 for the lightest beads and the higher numbers for the darker ones.
 
 Scanner design
 

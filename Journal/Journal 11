@@ -12,18 +12,22 @@ The first design is an improved iteration of our initial model. It has a more re
 The edges will be rounded even more.
 A velcro handle will be added.
 The sensor opening is on the bottom.
+![Low-fidelity prototype 1](images/prototype-1.jpg)
 
 Design prototype #2
 This design intentionally imitates the appearance of the wax cylinder that inspired Nadia's project. Since the components need to fit inside, the casing has to be more elongated so it looks clean rather than bulky. For colour, the case could stay black, or be printed in one of the tapestry's colours so it feels like part of the art piece.
 
 The sensor sits on the bottom, on a flat surface.
 A handle is a possible addition.
+![Low-fidelity prototype 2](images/prototype-2.jpg)
 
 Design prototype #3
 This design is also cylindrical, to replicate traditional wax cylinders. The base is flatter, because Nadia mentioned she would prefer to hold the object by its sides rather than like a flashlight. To keep her original vision while accommodating this, we added a handle instead of adding grips to the sides.
 
 There is no flat surface.
 An opening holds the sensor in place. Its walls are recessed inwards, so the scanner keeps its cylinder shape while the sensor stays stable.
+![Low-fidelity prototype 3](images/prototype-3.jpg)
+![Prototype 3, opening for the sensor](images/prototype-3-opening.jpg)
 
 Making these physical versions helped us compare the designs in a way sketches couldn't. Small details, like where the sensor sits and whether there's a flat surface, change how the scanner rests against the beads and how natural it feels in the hand.
 
@@ -34,6 +38,7 @@ We printed a first version of the case, but we'll need a new version. The final 
 Electronics
 
 We soldered the Arduino to the other electronic components. Until now, most of our tests used loose connections, so soldering makes the setup more solid and compact, and closer to something that can actually fit and stay secure inside the case.
+The code also went through a few versions. One version played a different track depending on how light or dark the bead was, from track 1 for the lightest to track 4 for the darkest. Other versions tried playing random clips. The latest version plays one song on a loop, and the brightness changes how it sounds instead of switching tracks: light pieces play louder, dark pieces play quieter and more muffled, and when nothing is under the sensor the song keeps going very quietly underneath. This is closer to the idea of the voice becoming clearer as you move across the beads, and the scanner starts playing by itself without a computer.
 
 The piece and meeting Nadia
 
